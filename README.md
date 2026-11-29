@@ -3,6 +3,9 @@
 Soccer players' external-load profile analysis with a Bayesian hidden Markov
 model.
 
+Currently the repository contains no supplementary data for fitting the model.
+An example of a successful run can be found [here](https://github.com/JussiKoo/soccer_hmm/tree/main/models/run_42)
+
 ## Install
 
 Python 3.12 or newer is required. From the repository root, activate the
